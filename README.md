@@ -57,4 +57,4 @@ If you like the tools I create or want to ask a question regarding them, you can
 
 ***
 
-*“Hey, I'm still relatively new to this field. Building tools and making ideas come to life is truly awesome for me, and I am sharing those products in the hope that they will be helpful to others.”* 📱⚡
+*“Hey, I'm still relatively new to this field. Building tools and making ideas come to life is truly awesome for me, and I am sharing those projects in hope that they will be helpful to others.”* 📱⚡
