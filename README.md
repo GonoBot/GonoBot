@@ -34,26 +34,25 @@ I create tools for everyday use, such as Gulps. My main focus is building tools 
 ## 📈 Dev Activity
 
 ```text
-       ___________
-      //   |   | \\
-     //  GonoBot  \\
-    //_____________\\
-    [===============]
+       ____________
+      //   |   |  \\
+     //  Gono Bot  \\
+    //______________\\
+    [================]
 
-    |               |   Python Automation: 95%
-    |   [|||||||]   |   Git Workflows:     5%
-    |_______________|
+    |                |   Python Automation: 95%
+    |   [|||||||]    |   Git Workflows:     5%
+    |________________|
 ```
 
 ---
 
 ## 🤝 Connect With Me
 
-If you like the tools I create or want to ask a question regarding them, you can connect with me through my social handles:
+If you like the tools I create or want to ask a question regarding them, you can connect with me through my Website :
 
-- **Email:** `your.email@example.com`
-- **Discord:** `YourHandle#0000`
-- **Portfolio / Link:** `https://github.io`
+- **Email:** `https://gonobot.in/contact-us/`
+- **Discord:** `g`
 
 ***
 
